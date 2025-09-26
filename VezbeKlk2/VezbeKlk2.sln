@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34622.214
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "VezbeKlk2", "VezbeKlk2.vcxproj", "{072BC350-7E63-497D-8909-D5ED798B1005}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{C1AAC9D7-87F8-4282-A6AF-923B709B847F}"
+	ProjectSection(SolutionItems) = preProject
+		izlaz.txt = izlaz.txt
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{072BC350-7E63-497D-8909-D5ED798B1005}.Debug|x64.ActiveCfg = Debug|x64
+		{072BC350-7E63-497D-8909-D5ED798B1005}.Debug|x64.Build.0 = Debug|x64
+		{072BC350-7E63-497D-8909-D5ED798B1005}.Debug|x86.ActiveCfg = Debug|Win32
+		{072BC350-7E63-497D-8909-D5ED798B1005}.Debug|x86.Build.0 = Debug|Win32
+		{072BC350-7E63-497D-8909-D5ED798B1005}.Release|x64.ActiveCfg = Release|x64
+		{072BC350-7E63-497D-8909-D5ED798B1005}.Release|x64.Build.0 = Release|x64
+		{072BC350-7E63-497D-8909-D5ED798B1005}.Release|x86.ActiveCfg = Release|Win32
+		{072BC350-7E63-497D-8909-D5ED798B1005}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0ABF72AE-6111-413B-9192-FB302473D2B6}
+	EndGlobalSection
+EndGlobal

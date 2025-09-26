@@ -1,0 +1,4 @@
+Adresa: prilepac, Boja: crvena
+Broj autica: 4, Tezina jednog autica: 150, Cena jednog autica: 500
+Adresa: prilepac, Boja: crna
+Broj cokolada: 12, Tezina cokolada: 14, Cena cokolada po tezini: 50

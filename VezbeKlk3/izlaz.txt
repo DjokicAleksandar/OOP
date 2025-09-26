@@ -1,0 +1,6 @@
+Cena: 100, broj masnica: 20
+Procenat kakaa: 40
+Cena: 200, broj masnica: 11
+Materijal: plisana
+Cena: 200, broj masnica: 9
+Procenat kakaa: 20
